@@ -1,0 +1,5 @@
+google-generativeai
+python-dotenv
+chromadb
+colorama
+sentence-transformers
